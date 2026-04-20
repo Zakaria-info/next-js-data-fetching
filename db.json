@@ -1,0 +1,59 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Bluetooth Speaker",
+      "brand": "SoundMax",
+      "price": 59.99,
+      "category": "Electronics",
+      "stock": 25,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1518444021823-6f6b7d1c2c9a",
+      "description": "High-quality wireless headphones with noise cancellation and long battery life."
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch Series 7",
+      "brand": "TechTime",
+      "price": 129.99,
+      "category": "Wearables",
+      "stock": 15,
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552",
+      "description": "Feature-packed smartwatch with health tracking and notifications."
+    },
+    {
+      "id": 3,
+      "name": "Gaming Mechanical Keyboard",
+      "brand": "KeyPro",
+      "price": 89.99,
+      "category": "Accessories",
+      "stock": 30,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+      "description": "RGB mechanical keyboard designed for gamers with customizable keys."
+    },
+    {
+      "id": 4,
+      "name": "4K Ultra HD Monitor",
+      "brand": "ViewPlus",
+      "price": 299.99,
+      "category": "Electronics",
+      "stock": 10,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf",
+      "description": "Crisp and vibrant 27-inch 4K monitor ideal for work and entertainment."
+    },
+    {
+      "id": 5,
+      "name": "Portable Power Bank 20000mAh",
+      "brand": "ChargeIt",
+      "price": 39.99,
+      "category": "Accessories",
+      "stock": 40,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1585386959984-a41552231658",
+      "description": "High-capacity power bank with fast charging support."
+    }
+  ]
+}

@@ -19,7 +19,7 @@ const PostPage = async() => {
     const posts = await getPost();
     return (
         <div>
-            <h2>Posts are comin soon {posts.length}</h2>
+            <h2>Posts length are {posts.length}</h2>
         </div>
     );
 };
